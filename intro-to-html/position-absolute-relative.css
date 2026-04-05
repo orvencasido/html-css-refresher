@@ -1,0 +1,116 @@
+h4 {
+	margin-bottom: 5px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+	height: 3000px;
+}
+
+p {
+	margin: 0;
+}
+
+.close-button-container {
+	background-color: rgb(0, 0, 0);
+	height: 40px;
+	width: 40px;
+	color: white;
+	font-family: Arial, Helvetica, sans-serif;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 20px;
+	font-size: 20px;
+	cursor: pointer;
+
+	position: absolute;
+	top: -15px;
+	left: -15px;
+}
+
+.timestamp-container {
+	position: absolute;
+	bottom: 10px;
+	right: 10px;
+}
+
+.timestamp {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: black;
+	color: white;
+	padding: 5px 7px;
+	border-radius: 2px;
+}
+
+.close-button-container:hover {
+	opacity: 0.7;
+}
+
+.close-button-container:active {
+	opacity: 0.3;
+}
+
+.bottom-box {
+	height: 180px;
+	width: 320px;
+	background-color: gray;
+
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+}
+
+.store-img-container {
+	position: relative;
+	width: 250px;
+}
+
+.store-img {
+	width: 250px;
+	height: 320px;
+}
+
+.discount-container {
+	background-color: black;
+
+	position: absolute;
+	top: 7px;
+	right: 0;
+}
+
+.discount-text {
+	color: white;
+	padding: 5px 10px;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.cart-container {
+	width: 250px;
+	height: 100px;
+	background-color: rgba(255, 255, 255, 0.8);
+
+	position: absolute;
+	bottom: 4px;
+
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.cart-button {
+	padding: 8px 15px;
+	font-size: 12px;
+	background-color: white;
+	border-style: solid;
+	border-width: 1px;
+	cursor: pointer;
+}
+
+.cart-button:hover {
+	opacity: 0.7;
+}
+
+.cart-button:active {
+	opacity: 0.3;
+}
