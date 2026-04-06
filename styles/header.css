@@ -1,0 +1,133 @@
+.header-container {
+    height: 57px;
+    display: flex;
+    border-bottom-color: rgb(204, 204, 204);
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
+}
+
+.header-left-container {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    flex-shrink: 0;
+}
+
+.hamburger-icon {
+    width: 21px;
+    height: 21px;
+    margin-right: 20px;
+}
+
+.youtube-img {
+    width: 80px;
+}
+
+.header-middle-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 15px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+
+.search-bar {
+    height: 30px;
+    border-style: solid;
+    border-color: rgb(204, 204, 204);
+    border-width: 1px;
+    border-radius: 2px;
+    box-shadow: inset 1px 1px 5px rgba(0, 0, 0, 0.015);
+    min-width: 15px;
+    width: 300px;
+}
+
+.search-icon-container {
+    display: flex;
+    width: 51px;
+    height: 32px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(247, 247, 247);
+    border-color: rgb(204, 204, 204);
+    border-style: solid;
+    border-width: 1px;
+    box-shadow: inset 1px 1px 5px rgba(0, 0, 0, 0.015);
+    margin-left: -1px;
+    margin-right: 7px;
+    flex-shrink: 0;
+}
+
+.search-icon {
+    width: 21px;
+}
+
+.voice-icon-container {
+    display: flex;
+    width: 31px;
+    height: 31px;
+    background-color: rgb(248, 248, 248);
+    border-radius: 15px;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.voice-icon {
+    width: 21px;
+    height: 21px;
+}
+
+.header-right-container {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-right: 20px;
+    gap: 20px;
+    flex-shrink: 0;
+}
+
+.upload-icon {
+    width: 21px;
+}
+
+.youtube-apps-icon {
+    width: 21px;
+}
+
+.notification-icon-container {
+    position: relative;
+}
+
+.notification-icon {
+    width: 21px;
+}
+
+.notificiation-red {
+    position: absolute;
+    top: -2px;
+    right: -6px;
+
+    background-color: rgb(223, 0, 0);
+    color: white;
+    font-family: Roboto;
+    font-size: 8px;
+    width: 13px;
+    height: 12px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+    font-weight: 500;
+    border-style: solid;
+    border-color: white;
+    border-width: 2px;
+}
+
+.yt-acc-icon {
+    width: 28px;
+    border-radius: 10px;
+}
