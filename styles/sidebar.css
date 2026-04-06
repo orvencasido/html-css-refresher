@@ -1,0 +1,36 @@
+.sidebar-container {
+    width: 74px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+
+    position: fixed;
+    z-index: 1;
+    top: 57px;
+    background-color: white;
+    left: 0;
+}
+
+.sidebar-icon-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 74px;
+    width: 74px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.sidebar-icon-container:hover {
+    background-color: rgb(241, 241, 241);
+}
+
+.sidebar-icon {
+    width: 24px;
+}
+
+.sidebar-text {
+    margin-top: 4px;
+    font-size: 10px;
+}

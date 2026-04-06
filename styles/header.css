@@ -1,26 +1,35 @@
 .header-container {
     height: 57px;
     display: flex;
+    width: 100%;
     border-bottom-color: rgb(204, 204, 204);
     border-bottom-style: solid;
     border-bottom-width: 1px;
+    background-color: white;
+
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
 }
 
 .header-left-container {
     display: flex;
     align-items: center;
-    padding-left: 20px;
+    padding-left: 25px;
     flex-shrink: 0;
 }
 
 .hamburger-icon {
-    width: 21px;
-    height: 21px;
-    margin-right: 20px;
+    width: 24px;
+    height: 24px;
+    margin-right: 25px;
+    cursor: pointer;
 }
 
 .youtube-img {
-    width: 80px;
+    width: 90px;
+    cursor: pointer;
 }
 
 .header-middle-container {
@@ -34,7 +43,7 @@
 }
 
 .search-bar {
-    height: 30px;
+    height: 38px;
     border-style: solid;
     border-color: rgb(204, 204, 204);
     border-width: 1px;
@@ -42,12 +51,27 @@
     box-shadow: inset 1px 1px 5px rgba(0, 0, 0, 0.015);
     min-width: 15px;
     width: 300px;
+    padding-left: 12px;
+    font-size: 15px;
+    z-index: 1;
+}
+
+.search-bar:focus {
+    border-style: solid;
+    border-width: 1px;
+    outline: none;
+    border-color: rgb(0, 86, 167);
+}
+
+.search-bar::placeholder {
+    font-size: 15px;
+    color: rgb(117, 117, 117);
 }
 
 .search-icon-container {
     display: flex;
-    width: 51px;
-    height: 32px;
+    width: 64px;
+    height: 40px;
     justify-content: center;
     align-items: center;
     background-color: rgb(247, 247, 247);
@@ -58,6 +82,11 @@
     margin-left: -1px;
     margin-right: 7px;
     flex-shrink: 0;
+    cursor: pointer;
+}
+
+.search-icon-container:hover {
+    background-color: rgb(230, 230, 230);
 }
 
 .search-icon {
@@ -66,13 +95,14 @@
 
 .voice-icon-container {
     display: flex;
-    width: 31px;
-    height: 31px;
+    width: 40px;
+    height: 40px;
     background-color: rgb(248, 248, 248);
-    border-radius: 15px;
+    border-radius: 20px;
     justify-content: center;
     align-items: center;
     flex-shrink: 0;
+    cursor: pointer;
 }
 
 .voice-icon {
@@ -85,24 +115,29 @@
     justify-content: flex-end;
     align-items: center;
     padding-right: 20px;
-    gap: 20px;
+    gap: 28px;
     flex-shrink: 0;
+    margin-right: 3px;
 }
 
 .upload-icon {
-    width: 21px;
+    width: 24px;
+    cursor: pointer;
 }
 
 .youtube-apps-icon {
-    width: 21px;
+    width: 24px;
+    cursor: pointer;
 }
 
 .notification-icon-container {
     position: relative;
+    margin-top: 4px;
+    cursor: pointer;
 }
 
 .notification-icon {
-    width: 21px;
+    width: 24px;
 }
 
 .notificiation-red {
@@ -113,9 +148,9 @@
     background-color: rgb(223, 0, 0);
     color: white;
     font-family: Roboto;
-    font-size: 8px;
-    width: 13px;
-    height: 12px;
+    font-size: 10px;
+    width: 15px;
+    height: 14px;
 
     display: flex;
     justify-content: center;
@@ -128,6 +163,7 @@
 }
 
 .yt-acc-icon {
-    width: 28px;
+    width: 32px;
     border-radius: 10px;
+    cursor: pointer;
 }
